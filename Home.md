@@ -11,10 +11,10 @@ This repo is rich in functions, examples:
 
 ## What do we use of libraries for this project & requirements
 1. For the c binding: 
-> The <stdio.h>
-For windows: The <windows.h>.
-For POSIX (Linux, macOS): <unistd.h>
+* The <stdio.h>
+* For windows: The <windows.h>.
+* For POSIX (Linux, macOS): <unistd.h>
 2. For the Python binding:
-> The python interpreter with the standard library.
+* The python interpreter with the standard library.
 3. For the java binding:
-> The java.io.File class and java.
+* The java.io.File class and java.
