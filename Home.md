@@ -17,4 +17,4 @@ This repo is rich in functions, examples:
 2. For the Python binding:
 > The python interpreter with the standard library.
 3. For the java binding:
-> The java.io.File library and java.
+> The java.io.File class and java.
