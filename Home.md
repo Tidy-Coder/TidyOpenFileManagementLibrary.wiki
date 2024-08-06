@@ -16,3 +16,5 @@ This repo is rich in functions, examples:
 > For POSIX (Linux, macOS): <unistd.h>
 2. For the Python binding:
 > The python interpreter with the standard library.
+3. For the java binding:
+> The java.io.File library and java.
