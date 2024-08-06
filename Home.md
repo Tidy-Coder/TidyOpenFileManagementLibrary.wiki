@@ -12,7 +12,7 @@ This repo is rich in functions, examples:
 ## What do we use of libraries for this project & requirements
 1. For the c binding: 
 * The <stdio.h>
-* For windows: The <windows.h>.
+* For windows: The <windows.h>
 * For POSIX (Linux, macOS): <unistd.h>
 2. For the Python binding:
 * The python interpreter with the standard library.
